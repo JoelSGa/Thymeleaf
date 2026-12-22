@@ -1,0 +1,26 @@
+info:
+  name: Modificar socio
+  type: http
+  seq: 4
+
+http:
+  method: PUT
+  url: localhost:8080/api/socios/14
+  body:
+    type: json
+    data: |-
+      {
+          "nombre": "Adrián",
+          "apellidos": "González Pazos",
+          "email": "adrian.pazos@mail.test",
+          "fechaNacimiento": "1999-01-12",
+          "activo": false
+      }
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+  forwardAuthorizationHeader: false

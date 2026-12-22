@@ -1,0 +1,25 @@
+info:
+  name: Crear Socio
+  type: http
+  seq: 3
+
+http:
+  method: POST
+  url: localhost:8080/api/socios
+  body:
+    type: json
+    data: |-
+      {
+          "nombre": "Adrián",
+          "apellidos": "González Pazos",
+          "email": "adri.pazos@mail.test",
+          "fechaNacimiento": "1999-01-12"
+      }
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+  forwardAuthorizationHeader: false

@@ -1,0 +1,20 @@
+info:
+  name: Devolver
+  type: http
+  seq: 4
+
+http:
+  method: PUT
+  url: localhost:8080/api/prestamos/23/devolucion?copiaDañada=false
+  params:
+    - name: copiaDañada
+      value: "false"
+      type: query
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+  forwardAuthorizationHeader: false

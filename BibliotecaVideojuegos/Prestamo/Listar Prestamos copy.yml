@@ -1,0 +1,29 @@
+info:
+  name: Listar Prestamos copy
+  type: http
+  seq: 2
+
+http:
+  method: GET
+  url: localhost:8080/api/prestamos?socio=irene&titulo=&estado=&fechaDesde=
+  params:
+    - name: socio
+      value: irene
+      type: query
+    - name: titulo
+      value: ""
+      type: query
+    - name: estado
+      value: ""
+      type: query
+    - name: fechaDesde
+      value: ""
+      type: query
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+  forwardAuthorizationHeader: false

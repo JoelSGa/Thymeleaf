@@ -1,0 +1,25 @@
+info:
+  name: Insertar Videojuego
+  type: http
+  seq: 3
+
+http:
+  method: POST
+  url: localhost:8080/api/videojuegos
+  body:
+    type: json
+    data: |-
+      {
+          "titulo": "Grand Theft Auto VI ",
+          "añoLanzamiento": 2026,
+          "pegi": 18,
+          "idDesarrolladora": 33
+      }
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+  forwardAuthorizationHeader: false
